@@ -1,0 +1,19 @@
+Dataset name :Saarbruecken Voice Database
+
+Dataset Link :https://stimmdatenbank.coli.uni-saarland.de/index.php4#target
+
+Number of Data used :523
+
+Number of classes :2 class (0-healthy, 1-disease)
+
+Class Labels : 0 and 1
+
+Number of Data in each class label :
+
+healty = 101 
+disease =422
+
+Learning Rate : 
+
+learning_rate=0.001
+

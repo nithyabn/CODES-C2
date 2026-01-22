@@ -1,0 +1,15 @@
+Training Percentage %:  60
+Train (313, 1000)
+Test (210, 1000)
+
+Training Percentage %:  70
+Train (366, 1000)
+Test (157, 1000)
+
+Training Percentage %:  80
+Train (418, 1000)
+Test (105, 1000)
+
+Training Percentage %:  90
+Train (470, 1000)
+Test (53, 1000)
